@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Beginner Workout Guide</title>
+    <style>
+        body {
+            font-family: Georgia;
+            margin: 0;
+            background-image: url("gymimagefree.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: green;
+            text-align: center;
+        }
+
+        header {
+            background-color: white;
+            padding: 20px;
+            border-bottom: 3px solid green;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        section {
+			margin: 20px auto;
+			padding: 25px;
+			max-width: 700px;
+			background: rgba(255, 255, 255, 0.75);
+			backdrop-filter: blur(10px);
+			border-radius: 25px;
+			border: 1px solid rgba(255, 255, 255, 0.3);
+			box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+			text-align: center;
+			transition: all 0.3s ease;
+		}
+
+        section:hover {
+            transform: scale(1.02);
+        }
+
+        h2 {
+            margin-bottom: 5px;
+        }
+
+        .desc {
+            font-style: italic;
+            color: darkgreen;
+            margin-bottom: 10px;
+        }
+
+        .exercise {
+            margin: 5px;
+        }
+
+        .tip {
+            margin-top: 15px;
+            padding: 10px;
+            border-left: 5px solid green;
+            text-align: left;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            margin: 10px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: darkgreen;
+            transform: scale(1.05);
+        }
+
+        .content {
+            display: none;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        footer {
+            background-color: white;
+            padding: 15px;
+            margin-top: 20px;
+            border-top: 2px solid green;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Beginner Workout Guide</h1>
+    <p>Note:
+		This workout guide is specifically created for beginners who have little to no idea how to start working out. It focuses on basic exercises and simple instructions that are easy to follow and understand.
+		The purpose of this guide is to help you build a strong foundation, gain confidence, and develop a consistent workout routine without feeling overwhelmed.</p>
+</header>
+
+<section>
+    <h2>Cardio</h2>
+    <p class="desc">Burn calories and improve endurance</p>
+    <button onclick="toggleSection('cardio', this)">Show</button>
+
+    <div id="cardio" class="content">
+        <p class="exercise">Walking</p>
+        <p class="exercise">Jumping Jacks or Rope</p>
+        <p class="exercise">Running / Jogging</p>
+        <p class="exercise">High Knees</p>
+
+        <div class="tip">
+            <b>Tips:</b>
+            <ul>
+                <li>Start slow</li>
+                <li>Drink water</li>
+                <li>Keep a steady pace</li>
+                <li>Make it fun</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Strength Training</h2>
+    <p class="desc">Build muscles and increase strength (Focus: Full body)</p>
+    <button onclick="toggleSection('strength', this)">Show</button>
+
+    <div id="strength" class="content">
+        <p class="exercise">Squats</p>
+        <p class="exercise">Push-ups</p>
+        <p class="exercise">Lunges</p>
+        <p class="exercise">Calf raises</p>
+
+        <div class="tip">
+            <b>Tips:</b>
+            <ul>
+                <li>Use proper form</li>
+                <li>Rest between sets</li>
+                <li>Increase reps gradually</li>
+                <li>Start with easier versions if needed</li>
+	<p>Video guide:<a href="https://www.youtube.com/watch?v=m5hqH61paC4" target="_blank">Click here</a></p>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Stretching</h2>
+    <p class="desc">Improve flexibility and prevent injury</p>
+    <button onclick="toggleSection('stretch', this)">Show</button>
+
+    <div id="stretch" class="content">
+        <p class="exercise">Hip rotations / single</p>
+        <p class="exercise">Hip rotations</p>
+        <p class="exercise">Side leg raises</p>
+        <p class="exercise">Chest expansions</p>
+		<p class="exercise">Alternate chest expansions</p>
+
+        <div class="tip">
+            <b>Tips:</b>
+            <ul>
+                <li>Stay consistent for better flexibility over time</li>
+                <li>Breathe slowly</li>
+                <li>Do after workouts or morning</li>
+		<p>Video guide:<a href="https://www.youtube.com/watch?v=VrYbsmnLDxg&t=1s" target="_blank">Click here</a></p>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Reminder</h2>
+    <button onclick="toggleSection('reminder', this)">Show</button>
+
+    <div id="reminder" class="content">
+        <div class="tip">
+            <ul>
+                <li>Cardio burns calories</li>
+                <li>Strength builds muscles</li>
+                <li>Stretching prevents injury</li>
+                <li>Start slow and stay consistent</li>
+                <li>Exercise + diet = results</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Beginner Workout Guide</p>
+</footer>
+
+<script>
+function toggleSection(id, btn) {
+    var section = document.getElementById(id);
+
+    if (section.style.display === "none" || section.style.display === "") {
+        section.style.display = "block";
+        btn.textContent = "Hide";
+    } else {
+        section.style.display = "none";
+        btn.textContent = "Show";
+    }
+}
+</script>
+
+</body>
+</html>
